@@ -132,6 +132,12 @@ Feedback channel: public GitHub Issues at [https://github.com/everyinfra/analysi
 
 These Skills get better when the people who analyse data every day add what they know. Propose a Skill, report a wrong result, improve an example or send a whole new Skill: see [CONTRIBUTING.md](CONTRIBUTING.md). Maintainers review every contribution by hand, and contributors are credited in [CONTRIBUTORS.md](CONTRIBUTORS.md). Ideas and questions go to [Discussions](https://github.com/everyinfra/analysis-skills/discussions).
 
+<!-- company-info -->
+## Company
+
+EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com](https://everyinfra.com)
+<!-- /company-info -->
+
 ## License
 
 Apache-2.0. See `LICENSE`.
